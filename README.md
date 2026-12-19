@@ -1,5 +1,6 @@
 # 一緒にRailsガイドを読みません会？の概要
 https://school.runteq.jp/v2/runteq_events/1867
+https://www.figma.com/board/LRwicvKNsLpf2ZVefQsUVl/%E3%82%AC%E3%82%A4%E3%83%89%E8%AA%AD%E6%9B%B8%E4%BC%9A%E3%81%AE%E4%BA%88%E5%82%99?node-id=0-1&t=2cdnIgFVEAmIE10B-0
 
 後世に引き継ぐためにリポジトリに残します
 
