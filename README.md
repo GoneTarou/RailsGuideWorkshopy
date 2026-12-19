@@ -23,7 +23,9 @@ https://school.runteq.jp/v2/runteq_events/1867
 | 12/12 | セキュリティ編  | 4名 |
 | 12/19 | TypeScriptのあらまし編  | 名 |
 | 12/26 | 編  | 名 |
+| 2027/1/2 | TypeScriptのあらまし編  | 名 |
 | 2027/1/9 | TypeScriptのあらまし編  | 名 |
+
 
 
 
