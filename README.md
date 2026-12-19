@@ -23,8 +23,8 @@ https://www.figma.com/board/LRwicvKNsLpf2ZVefQsUVl/%E3%82%AC%E3%82%A4%E3%83%89%E
 | 12/5 | コールバック後編  | 3名 |
 | 12/12 | セキュリティ編  | 4名 |
 | 12/19 | TypeScriptのあらまし編  | 6名 |
-| 12/26 | 編  | 名 |
-| 2027/1/2 | 編  | 名 |
+| 12/26 | 読んで学ぶTypeScript前編  | 名 |
+| 2027/1/2 | 作って学ぶTypeScript編  | 名 |
 | 1/9 | 編  | 名 |
 
 
